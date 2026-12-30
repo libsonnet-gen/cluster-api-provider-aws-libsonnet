@@ -1,0 +1,10 @@
+{
+  "description": "cluster-api-provider-aws jsonnet library",
+  "groups": "cluster.x-k8s.io",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/kubernetes-sigs/cluster-api-provider-aws",
+    "assets": "infrastructure-components.yaml",
+    "versionLimit": 4
+  }
+}
